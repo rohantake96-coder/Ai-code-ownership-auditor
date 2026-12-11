@@ -14,6 +14,19 @@ Checks whether developers understand the code they committed.
 ## Tech
 Python, Streamlit, PostgreSQL (Neon), GitPython, radon, Groq API
 
+## Deployment
+
+The application is deployed using separate hosting platforms:
+
+| Component | Platform |
+| --- | --- |
+| Web app (frontend and backend) | Streamlit Community Cloud |
+| PostgreSQL Database | Neon |
+| LLM API | Groq |
+| Source Code | GitHub |
+
+The app is built with Streamlit, so its interface and Python code run together as a single app. Database and API credentials are stored as secrets on Streamlit Community Cloud and are not kept in the repository.
+
 ## Run locally
 1. `pip install -r requirements.txt`
 2. Create a PostgreSQL database and run `schema.sql`
