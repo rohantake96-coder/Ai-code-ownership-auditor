@@ -42,3 +42,6 @@ The app is built with Streamlit, so its interface and Python code run together a
 
 ## Pilot test
 Not yet completed.
+
+## License
+MIT License. See the [LICENSE](LICENSE) file.
