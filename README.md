@@ -1,0 +1,31 @@
+# AI Code Ownership Auditor
+
+Checks whether developers understand the code they committed.
+
+**Live demo:** https://ai-code-ownership-auditor-mfyuhjwrn6id7pgzpfltdu.streamlit.app/
+
+## How it works
+1. Reads a public GitHub repo and extracts Python functions
+2. Uses Git blame to find each function's owner
+3. Ranks functions by risk (complexity, length, recent changes, AI co-author tags)
+4. An LLM asks 3 questions about a function and grades each answer from 0 to 3
+5. A dashboard shows understanding scores and a downloadable report
+
+## Tech
+Python, Streamlit, PostgreSQL (Neon), GitPython, radon, Groq API
+
+## Run locally
+1. `pip install -r requirements.txt`
+2. Create a PostgreSQL database and run `schema.sql`
+3. Add DATABASE_URL, LLM_API_KEY, LLM_BASE_URL and LLM_MODEL to `.env`
+4. `streamlit run app.py`
+
+## Limitations
+- Python repos only
+- LLM grading can be wrong
+- Users could copy answers from a chatbot
+- Cannot reliably detect AI-written code
+- Re-analyzing a repo deletes its quiz answers
+
+## Pilot test
+Not yet completed.
