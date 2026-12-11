@@ -1,0 +1,7 @@
+streamlit
+gitpython
+radon
+psycopg[binary]
+openai
+python-dotenv
+pandas
