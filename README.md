@@ -33,6 +33,16 @@ The app is built with Streamlit, so its interface and Python code run together a
 3. Add DATABASE_URL, LLM_API_KEY, LLM_BASE_URL and LLM_MODEL to `.env`
 4. `streamlit run app.py`
 
+## Sample report
+
+Example output from the ownership dashboard after one quiz:
+
+| file | name | respondent | percent | status |
+| --- | --- | --- | --- | --- |
+| backend/app/routers/weather.py | get_weather | demo-user | 44 | Partial |
+
+Status bands: below 40% is Weak, 40–70% is Partial, and above 70% is Strong.
+
 ## Limitations
 - Python repos only
 - LLM grading can be wrong
